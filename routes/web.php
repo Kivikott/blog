@@ -15,9 +15,6 @@ Route::get('/feed', [PublicController::class, 'feed'])->name('feed')->middleware
 
 Route::get('/secure', [PublicController::class, 'index'])->name('secure')->middleware(['auth', 'password.confirm']);
 
-Route::get('/', function () {
-    return view('pages.home');
-});
 // Route::get('/admin/posts', [PostController::class, 'index'])->name('posts.index');
 // Route::get('/admin/posts/create', [PostController::class, 'create'])->name('posts.create');
 // Route::post('/admin/posts', [PostController::class, 'store'])->name('posts.store');
