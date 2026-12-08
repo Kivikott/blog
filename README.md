@@ -2,7 +2,7 @@
 2. winget install vscode git php 
 3. bun install command from bun site
 4. composer installer link 
-5. php.ini extentions
+5. php.ini extensions
 6. composer install
 7. bun install
 8. create .env file from .env.example
