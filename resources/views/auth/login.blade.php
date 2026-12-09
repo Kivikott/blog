@@ -2,7 +2,9 @@
 @section('content')
     <div class="container mx-auto">
         <!-- Session Status -->
-        <x-auth-session-status class="mb-4" :status="session('status')" />
+        @if (session('status'))
+            <div role="alert" class="alert alert-success alert-soft w-2/3 mx-auto mb-4">{{ session('status') }}</div>
+        @endif
 
         <form method="POST" action="{{ route('login') }}" class="card bg-base-300 shadow-sm w-2/3 mx-auto p-3">
             @csrf
